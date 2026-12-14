@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/gdamore/tcell/v2 v2.13.10
-	github.com/rae-api-com/go-rae v0.10.0
+	github.com/rae-api-com/go-rae v0.11.0
 	github.com/rivo/tview v0.42.0
 	github.com/sonirico/vago v0.12.0
 )
